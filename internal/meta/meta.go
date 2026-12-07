@@ -3,11 +3,11 @@ package meta
 
 const (
 	// Name 应用名称。
-	Name = "hfmd"
+	Name = "HFMD"
 	// Version 当前版本号。
-	Version = "v1.0.0"
+	Version = "V1.0.0"
 	// Author 作者信息。
-	Author = "Robin.Young"
+	Author = "ROBIN.YOUNG"
 	// Repo 项目仓库地址。
 	Repo = "https://github.com/ryspecx/hfmd"
 	// UserAgent 下载请求使用的 UA。

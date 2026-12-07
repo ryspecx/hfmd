@@ -23,8 +23,6 @@ const PAGE_META: Record<PageKey, { title: string; description: string }> = {
   settings: { title: '配置', description: '设置模型镜像源与本地模型根路径' },
 };
 
-const FALLBACK_REPO = 'https://github.com/ryspecx/hfmd';
-
 /** 从 URL hash 解析当前功能页 */
 function readPageFromHash(): PageKey {
   const hash = window.location.hash.replace(/^#\/?/, '');
@@ -87,7 +85,6 @@ function HfmdApp() {
   }, []);
 
   const meta = PAGE_META[page];
-  const repo = info?.repo || FALLBACK_REPO;
 
   return (
     <Layout className="hf-shell">
@@ -126,7 +123,7 @@ function HfmdApp() {
 
       <Layout.Footer className="hf-footer">
         <Typography.Text type="secondary">
-          hfmd {info?.version || 'v0.0.1'} · By {info?.author || 'Robin.Young'}
+          HFMD {info?.version || 'V1.0.0'} · BY {info?.author || 'ROBIN.YOUNG'}
         </Typography.Text>
       </Layout.Footer>
     </Layout>
