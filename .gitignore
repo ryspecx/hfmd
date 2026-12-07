@@ -32,3 +32,24 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# hfmd 运行与构建产物
+/hfmd
+/hfmd.exe
+/hfmd-linux-*
+/hfmd-darwin-*
+/hfmd-windows-*
+hfmd.log
+# 运行时生成的配置与任务记录（与程序同目录）
+/config.json
+/tasks.json
+hfmd-web/node_modules
+hfmd-web/dist
+
+# 前端构建输出（由 Vite 生成到后端源码目录供内嵌）
+/internal/web/*
+!/internal/web/.gitkeep
+
+# 构建产物（按平台分目录）
+/release/*
+!/release/.gitkeep
