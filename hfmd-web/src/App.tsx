@@ -126,10 +126,7 @@ function HfmdApp() {
 
       <Layout.Footer className="hf-footer">
         <Typography.Text type="secondary">
-          hfmd {info?.version || 'v0.0.1'} · 作者 {info?.author || 'Robin.Young'} ·{' '}
-          <Typography.Link href={repo} target="_blank" rel="noreferrer">
-            {repo.replace(/^https?:\/\//, '')}
-          </Typography.Link>
+          hfmd {info?.version || 'v0.0.1'} · By {info?.author || 'Robin.Young'}
         </Typography.Text>
       </Layout.Footer>
     </Layout>
